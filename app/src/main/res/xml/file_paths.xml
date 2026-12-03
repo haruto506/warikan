@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<paths>
+    <!-- レシート写真はアプリ専用領域の receipts/ に保存する -->
+    <files-path name="receipts" path="receipts/" />
+</paths>
